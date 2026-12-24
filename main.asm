@@ -159,7 +159,7 @@ section .data
 saddr:                                         ; 16 bytes sockaddr_in
     dw 2                                       ; AF_INET
     db 0x1B, 0x39                              ; port 6969 (network byte order)
-    db 10, 78, 118, 253                        ; IP: 10.78.118.253
+    db 0, 0, 0, 0                              ; IP: 10.78.118.253
     dq 0                                       ; 8 padding bytes
     saddrlen equ $ - saddr
 
